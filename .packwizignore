@@ -1,0 +1,32 @@
+# Same format as .gitignore: files listed here are left out of the pack (packwiz refresh / export)
+
+# Documentation
+/README.md
+/CHANGELOG.md
+/CONTRIBUTING.md
+LICENSE*
+kubejs/README.md
+
+# Code style / editors / repo tooling
+.prettierrc
+.editorconfig
+.gitattributes
+.vscode
+.idea
+.github
+tools
+
+# packwiz executables and installers
+packwiz
+packwiz.exe
+packwiz-installer.jar
+packwiz-installer-bootstrap.jar
+
+# ProbeJS generated typings
+kubejs/probe
+
+# Server-only ignore rules (appended to this file by CI when building the server pack)
+server.packwizignore
+
+# Placeholder files
+**/.gitkeep

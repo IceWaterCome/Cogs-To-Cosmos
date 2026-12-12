@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.pw.toml": "toml",
+    "*.mcmeta": "json"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[toml]": { "editor.defaultFormatter": "tamasfe.even-better-toml" },
+  "search.exclude": { "kubejs/probe": true }
+}

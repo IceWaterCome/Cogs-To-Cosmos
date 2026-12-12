@@ -1,0 +1,24 @@
+# packwiz tools
+packwiz.exe
+packwiz
+packwiz-installer.jar
+packwiz-installer-bootstrap.jar
+
+# Exported packs
+*.zip
+*.mrpack
+/dist/
+
+# KubeJS / ProbeJS generated files
+kubejs/probe
+kubejs/exported
+kubejs/assets/kubejs/probe
+local/
+
+# IDE
+.idea
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store

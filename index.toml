@@ -1,0 +1,85 @@
+hash-format = "sha256"
+
+[[files]]
+file = "kubejs/assets/createastralneo/lang/en_us.json"
+hash = "cd6c203991427dd4ce8e3ac2b0ca6817da09fa113375a2e187904f381b4e0f91"
+
+[[files]]
+file = "kubejs/assets/createastralneo/lang/zh_cn.json"
+hash = "de4a988e027a943f8f97a6c9cc5d700b8a3b5518fdfcbed633990dbdf7018e1b"
+
+[[files]]
+file = "kubejs/client_scripts/recipe_viewer.js"
+hash = "b9b4d6ed2f092638f5b62e026e39b6fb9815a24ef1af402eb8090fc75c1667ad"
+
+[[files]]
+file = "kubejs/client_scripts/tooltips.js"
+hash = "75428c329044ae84b268dcb522d2561d645cd01d8abda11397e9ada379140277"
+
+[[files]]
+file = "kubejs/server_scripts/_lib/utils.js"
+hash = "3ac11df85c103bc695151a2efbf325cec1772f9141bff0522949e0b02a093e52"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/create/processing.js"
+hash = "4d514a3a683688bbf23e635e7e3f5186fffb921e56f62bc9906115a8832d7bc3"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/minecraft/crafting.js"
+hash = "b521b500c05d5ba9e672b7854fc6d58cd299dd48de8f495b2959896cc53f0744"
+
+[[files]]
+file = "kubejs/server_scripts/tags/items.js"
+hash = "dccfca6640f20c8f2333b0ae9b4c1aff0aac9fb90bb4ca724e8e6e21ee141bdf"
+
+[[files]]
+file = "kubejs/startup_scripts/_init.js"
+hash = "bc8fbaa2ed526e4865a859b6fbf0498f1764bd98cd9c6ee7f2a251aef4cb3e32"
+
+[[files]]
+file = "kubejs/startup_scripts/registry/blocks.js"
+hash = "c9b971a7aac27f750ac95e95afee5a32e90dbd40e86415b6e46de78833403283"
+
+[[files]]
+file = "kubejs/startup_scripts/registry/items.js"
+hash = "638d3c390e20c9dda4bd9f47500b0313d879980799e55eca5146bcf49845da63"
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "531aa276b74eabc24566c57412527767238c74ee16b9c646dff511f56dba990c"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
+metafile = true
+
+[[files]]
+file = "mods/probejs.pw.toml"
+hash = "e9c88dce32167908785df72cd7a8d7b3feffe12d10a6fafa4dbfe4b52bc09eab"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
+metafile = true

@@ -1,0 +1,6 @@
+# Appended to .packwizignore when building the server pack: excludes client-only content
+resourcepacks
+shaderpacks
+kubejs/assets
+kubejs/client_scripts
+config/**/*-client.toml

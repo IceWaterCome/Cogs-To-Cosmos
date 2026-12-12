@@ -1,0 +1,33 @@
+name: Build modpack
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@latest
+
+      - name: Export Modrinth pack
+        run: |
+          mkdir -p dist
+          packwiz refresh --build
+          packwiz modrinth export -o dist/CreateAstralNeo-${{ github.ref_name }}.mrpack
+
+      - name: Export CurseForge pack
+        run: packwiz curseforge export -o dist/CreateAstralNeo-${{ github.ref_name }}-curseforge.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: modpack
+          path: dist/

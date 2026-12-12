@@ -1,0 +1,16 @@
+name = "Create Astral Neo"
+author = "zhzheng"
+version = "0.1.0-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "71958b986fb12d90343beb28d1ed1b0466d29613a81c797f3f3b286a612f27c1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[options]
+acceptable-game-versions = ["1.21"]
