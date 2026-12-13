@@ -4,21 +4,21 @@ packwiz
 packwiz-installer.jar
 packwiz-installer-bootstrap.jar
 
-# Exported packs
-*.zip
-*.mrpack
-/dist/
-
 # KubeJS / ProbeJS generated files
 kubejs/probe
 kubejs/exported
 kubejs/assets/kubejs/probe
+kubejs/README.txt
+kubejs/config/probe-settings.json
+# Contains a local auth token
+kubejs/config/web_server.json
+kubejs/**/jsconfig.json
 local/
 
-# IDE
-.idea
-*.code-workspace
+# Build output
+/dist/
+*.zip
+*.mrpack
 
-# OS
-Thumbs.db
-.DS_Store
+# Our own mods: a local test build from `gradlew installToPack` (released jars come in through GitHub Releases)
+mods/astralneofixes.jar

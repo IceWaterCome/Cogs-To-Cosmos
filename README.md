@@ -1,7 +1,6 @@
-# Create Astral Neo
+# Create Astral Neo: modpack
 
-A NeoForge modpack built around [Create](https://modrinth.com/mod/create).
-The project layout follows [Create Astral](https://github.com/Laskyyy/Create-Astral) (managed with packwiz) and [ATM-10](https://github.com/AllTheMods/ATM-10/tree/main/kubejs) (KubeJS script organization).
+The packwiz modpack. All commands below run from this `modpack/` folder.
 
 | | Version |
 | --- | --- |
@@ -19,7 +18,6 @@ kubejs/                  KubeJS scripts, textures, lang, data (see kubejs/README
 config/                  Mod configs (commit only the files you change)
 defaultconfigs/          Server configs copied into new worlds
 resourcepacks/  shaderpacks/
-tools/                   Development helper scripts (not packaged)
 ```
 
 ## Setup
@@ -29,6 +27,7 @@ tools/                   Development helper scripts (not packaged)
 3. Create the dev instance (reads versions from `pack.toml`, downloads packwiz-installer-bootstrap, sets the pre-launch command, links `kubejs/`):
 
    ```powershell
+   # from the workspace root (CreateAstralNeo/, the folder that holds this modpack/)
    powershell -ExecutionPolicy Bypass -File .\tools\setup-prism-instance.ps1
    ```
 
@@ -45,14 +44,14 @@ tools/                   Development helper scripts (not packaged)
    "$INST_JAVA" -jar packwiz-installer-bootstrap.jar http://localhost:8080/pack.toml
    ```
 
-4. Run `.\tools\link-instance.ps1 -Instance <instance>\minecraft`.
+4. From the workspace root, run `.\tools\link-instance.ps1 -Instance <instance>\minecraft`.
 
 </details>
 
 ## Development
 
 ```powershell
-# 1. Start the local server from the repo root (keep it running); mods and configs sync on every game launch
+# 1. Start the local server from modpack/ (keep it running); mods and configs sync on every game launch
 packwiz serve
 
 # 2. Launch the CreateAstralNeo instance in Prism
@@ -64,6 +63,8 @@ packwiz serve
 | Remove a mod | `packwiz remove <name>` |
 | Update mods | `packwiz update <name>` / `packwiz update --all` |
 | After editing files by hand | `packwiz refresh` |
+| Test a local build of our own mod | `.\gradlew installToPack` in the mod's repo (`<workspace>/mods/<mod>`), then `packwiz refresh`. Delete `mods/<mod_id>.jar` again before committing a release `.pw.toml` |
+| Add a released build of our own mod | `packwiz url add <name> <GitHub Release asset URL>` |
 | Export Modrinth pack | `packwiz mr export` |
 | Export CurseForge pack | `packwiz cf export` |
 
@@ -75,4 +76,4 @@ When adding mods, check that they resolve to a 1.21.1 build (`acceptable-game-ve
 
 ## Releases
 
-Pushing a `v*` tag makes GitHub Actions build a `.mrpack` and a CurseForge `.zip` (see `.github/workflows/build.yml`).
+Pushing a `v*` tag makes GitHub Actions build a `.mrpack` and a CurseForge `.zip` (see [.github/workflows/build.yml](.github/workflows/build.yml)).

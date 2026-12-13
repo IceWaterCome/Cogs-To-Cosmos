@@ -3,18 +3,18 @@
 # Documentation
 /README.md
 /CHANGELOG.md
-/CONTRIBUTING.md
 LICENSE*
 kubejs/README.md
+kubejs/README.txt
 
-# Code style / editors / repo tooling
-.prettierrc
-.editorconfig
+# Repo tooling
+.gitignore
 .gitattributes
-.vscode
-.idea
-.github
-tools
+.editorconfig
+.prettierrc
+.github/
+.vscode/
+/dist/
 
 # packwiz executables and installers
 packwiz
@@ -22,8 +22,11 @@ packwiz.exe
 packwiz-installer.jar
 packwiz-installer-bootstrap.jar
 
-# ProbeJS generated typings
+# KubeJS / ProbeJS generated and machine-local files
 kubejs/probe
+kubejs/**/jsconfig.json
+kubejs/config/probe-settings.json
+kubejs/config/web_server.json
 
 # Server-only ignore rules (appended to this file by CI when building the server pack)
 server.packwizignore
