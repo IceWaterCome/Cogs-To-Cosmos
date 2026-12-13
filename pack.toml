@@ -1,4 +1,4 @@
-name = "Create Astral Neo"
+name = "Create: Cogs to Cosmos"
 author = "zhzheng"
 version = "0.1.0-dev"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cd06f29baa2562ac802b6d7ba88b4f50cb69ab56e70d8c1709647e486d4c368c"
+hash = "865580d1e834d28317ed9c002dda0eb81e42cdc7ef6e4765e28da94d4295d8fb"
 
 [versions]
 minecraft = "1.21.1"

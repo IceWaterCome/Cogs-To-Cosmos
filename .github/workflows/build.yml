@@ -22,10 +22,10 @@ jobs:
         run: |
           mkdir -p dist
           packwiz refresh --build
-          packwiz modrinth export -o dist/CreateAstralNeo-${{ github.ref_name }}.mrpack
+          packwiz modrinth export -o dist/CogsToCosmos-${{ github.ref_name }}.mrpack
 
       - name: Export CurseForge pack
-        run: packwiz curseforge export -o dist/CreateAstralNeo-${{ github.ref_name }}-curseforge.zip
+        run: packwiz curseforge export -o dist/CogsToCosmos-${{ github.ref_name }}-curseforge.zip
 
       - uses: actions/upload-artifact@v4
         with:

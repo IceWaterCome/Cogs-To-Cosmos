@@ -1,4 +1,4 @@
-# Create Astral Neo: modpack
+# Create: Cogs to Cosmos: modpack
 
 The packwiz modpack. All commands below run from this `modpack/` folder.
 
@@ -27,11 +27,11 @@ resourcepacks/  shaderpacks/
 3. Create the dev instance (reads versions from `pack.toml`, downloads packwiz-installer-bootstrap, sets the pre-launch command, links `kubejs/`):
 
    ```powershell
-   # from the workspace root (CreateAstralNeo/, the folder that holds this modpack/)
+   # from the workspace root (CogsToCosmos/, the folder that holds this modpack/)
    powershell -ExecutionPolicy Bypass -File .\tools\setup-prism-instance.ps1
    ```
 
-   Press F5 in Prism if the `CreateAstralNeo` instance does not show up.
+   Press F5 in Prism if the `CogsToCosmos` instance does not show up.
 
 <details>
 <summary>Manual setup</summary>
@@ -54,7 +54,7 @@ resourcepacks/  shaderpacks/
 # 1. Start the local server from modpack/ (keep it running); mods and configs sync on every game launch
 packwiz serve
 
-# 2. Launch the CreateAstralNeo instance in Prism
+# 2. Launch the CogsToCosmos instance in Prism
 ```
 
 | Task | Command |

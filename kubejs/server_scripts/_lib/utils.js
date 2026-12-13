@@ -3,7 +3,7 @@
 
 const PACK_ID = global.PACK.id;
 
-/** Builds an ID in the pack namespace, e.g. id("foo") -> "createastralneo:foo" */
+/** Builds an ID in the pack namespace, e.g. id("foo") -> "cogstocosmos:foo" */
 const id = (path) => `${PACK_ID}:${path}`;
 
 /**

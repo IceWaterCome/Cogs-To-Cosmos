@@ -1,10 +1,10 @@
 // Registers custom blocks.
-// Textures go in kubejs/assets/createastralneo/textures/block/<name>.png
+// Textures go in kubejs/assets/cogstocosmos/textures/block/<name>.png
 
 StartupEvents.registry("block", (event) => {
   // Example:
   // event
-  //   .create("createastralneo:meteorite_stone")
+  //   .create("cogstocosmos:meteorite_stone")
   //   .soundType("stone")
   //   .hardness(3.0)
   //   .resistance(6.0)

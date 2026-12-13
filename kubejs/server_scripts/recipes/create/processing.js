@@ -14,8 +14,8 @@ ServerEvents.recipes((event) => {
   //
   // Sequenced assembly:
   // create.sequenced_assembly(["create:precision_mechanism"], "create:golden_sheet", [
-  //   create.deploying("createastralneo:incomplete_rocket_part", ["createastralneo:incomplete_rocket_part", "create:cogwheel"]),
-  //   create.pressing("createastralneo:incomplete_rocket_part", "createastralneo:incomplete_rocket_part"),
-  // ]).transitionalItem("createastralneo:incomplete_rocket_part").loops(3)
+  //   create.deploying("cogstocosmos:incomplete_rocket_part", ["cogstocosmos:incomplete_rocket_part", "create:cogwheel"]),
+  //   create.pressing("cogstocosmos:incomplete_rocket_part", "cogstocosmos:incomplete_rocket_part"),
+  // ]).transitionalItem("cogstocosmos:incomplete_rocket_part").loops(3)
   //   .id(id("sequenced_assembly/precision_mechanism"));
 });

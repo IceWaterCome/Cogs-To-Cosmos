@@ -1,16 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/astralneofixes/unify.json"
+file = "config/cogstocosmosfixes/unify.json"
 hash = "4843ddda5e3b23bf7a4a11dbe197aaff5668ac36ebb576545165e69d063bfeed"
 
 [[files]]
-file = "kubejs/assets/createastralneo/lang/en_us.json"
-hash = "cd6c203991427dd4ce8e3ac2b0ca6817da09fa113375a2e187904f381b4e0f91"
+file = "kubejs/assets/cogstocosmos/lang/en_us.json"
+hash = "5fb430e1572bfe8d421269672a61db3c5926b61f542856db9ade0fac2a509caf"
 
 [[files]]
-file = "kubejs/assets/createastralneo/lang/zh_cn.json"
-hash = "de4a988e027a943f8f97a6c9cc5d700b8a3b5518fdfcbed633990dbdf7018e1b"
+file = "kubejs/assets/cogstocosmos/lang/zh_cn.json"
+hash = "6a18b1a83e9902768ab2db0f194873cd20811aa05c8ddba96a294ef9e2b7be24"
 
 [[files]]
 file = "kubejs/client_scripts/recipe_viewer.js"
@@ -18,7 +18,7 @@ hash = "b9b4d6ed2f092638f5b62e026e39b6fb9815a24ef1af402eb8090fc75c1667ad"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "75428c329044ae84b268dcb522d2561d645cd01d8abda11397e9ada379140277"
+hash = "9c87ce0b80b572bd934d1844d4dca77b9caf05bc213ddec981b4f90c727f3f04"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -30,11 +30,11 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
 file = "kubejs/server_scripts/_lib/utils.js"
-hash = "3ac11df85c103bc695151a2efbf325cec1772f9141bff0522949e0b02a093e52"
+hash = "75c7db2b5b9b586c9d54a0d9a0bc58b0c8d6561df497f8cffde93569f1e9e6cd"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create/processing.js"
-hash = "4d514a3a683688bbf23e635e7e3f5186fffb921e56f62bc9906115a8832d7bc3"
+hash = "4c6d26eeccd910fbabdbaf87d18113db93497883e8edb8362d48b05ce527c28e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/minecraft/crafting.js"
@@ -42,19 +42,19 @@ hash = "b521b500c05d5ba9e672b7854fc6d58cd299dd48de8f495b2959896cc53f0744"
 
 [[files]]
 file = "kubejs/server_scripts/tags/items.js"
-hash = "dccfca6640f20c8f2333b0ae9b4c1aff0aac9fb90bb4ca724e8e6e21ee141bdf"
+hash = "70380614e721457831a8faefe6a2210200165b8fb76b66c99d18681cdcda0d65"
 
 [[files]]
 file = "kubejs/startup_scripts/_init.js"
-hash = "bc8fbaa2ed526e4865a859b6fbf0498f1764bd98cd9c6ee7f2a251aef4cb3e32"
+hash = "dfdbf0447a3263807d2fe3257d4833ec5c877aecfb4b213d4278cbae4a0e04d7"
 
 [[files]]
 file = "kubejs/startup_scripts/registry/blocks.js"
-hash = "c9b971a7aac27f750ac95e95afee5a32e90dbd40e86415b6e46de78833403283"
+hash = "9033bf210cb06f216da4dcc64a4eccc099f670538ebef92bb4431cdd88b25c17"
 
 [[files]]
 file = "kubejs/startup_scripts/registry/items.js"
-hash = "638d3c390e20c9dda4bd9f47500b0313d879980799e55eca5146bcf49845da63"
+hash = "29a02c0c4a5e86e26d3f626f76e5672831c6018bc04ab519c345c88510e91e2f"
 
 [[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
@@ -102,10 +102,6 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
-file = "mods/astralneofixes.jar"
-hash = "f514721c67cc12bed849dd552bd0c068441f3ff3af6cc29c5ca36b5489c20026"
-
-[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
@@ -114,6 +110,10 @@ metafile = true
 file = "mods/cc-tweaked.pw.toml"
 hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
+
+[[files]]
+file = "mods/cogstocosmosfixes.jar"
+hash = "92cd206d76ba7cb571ce72b889a957e6861e936f76defd63cc33be83590e9492"
 
 [[files]]
 file = "mods/common-storage-lib.pw.toml"
