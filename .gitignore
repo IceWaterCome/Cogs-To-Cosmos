@@ -21,4 +21,4 @@ local/
 *.mrpack
 
 # Our own mods: a local test build from `gradlew installToPack` (released jars come in through GitHub Releases)
-mods/cogstocosmosfixes.jar
+mods/ctccore.jar

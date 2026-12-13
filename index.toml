@@ -1,7 +1,7 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/cogstocosmosfixes/unify.json"
+file = "config/ctccore/unify.json"
 hash = "4843ddda5e3b23bf7a4a11dbe197aaff5668ac36ebb576545165e69d063bfeed"
 
 [[files]]
@@ -112,10 +112,6 @@ hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
 metafile = true
 
 [[files]]
-file = "mods/cogstocosmosfixes.jar"
-hash = "92cd206d76ba7cb571ce72b889a957e6861e936f76defd63cc33be83590e9492"
-
-[[files]]
 file = "mods/common-storage-lib.pw.toml"
 hash = "973d189eb0bb8a514bebc50e78bdbcc5f9e7b3d4869b3a9718ca63ca3afff215"
 metafile = true
@@ -144,6 +140,10 @@ metafile = true
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
+
+[[files]]
+file = "mods/ctccore.jar"
+hash = "a26cda6f7c0ae2a7c40f61f153107699630d89f19f5b0714d1594933efd94543"
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
