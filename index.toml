@@ -142,8 +142,9 @@ hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
 
 [[files]]
-file = "mods/ctccore.jar"
-hash = "a26cda6f7c0ae2a7c40f61f153107699630d89f19f5b0714d1594933efd94543"
+file = "mods/ctccore.pw.toml"
+hash = "cdc79512b122e490cd8c4ac88cd32d5a0615e4ed5d5021494ef9134f07eeae90"
+metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"

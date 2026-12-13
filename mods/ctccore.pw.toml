@@ -1,0 +1,8 @@
+name = "Create: Cogs to Cosmos Core"
+filename = "ctccore-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IceWaterCome/Cogs-To-Cosmos-Core/releases/download/v0.1.0/ctccore-0.1.0.jar"
+hash-format = "sha256"
+hash = "b82a73ea0fba70590d1d0b3ffef02c48fbaa08d4d9ec23721eca4cec7b2abf33"
