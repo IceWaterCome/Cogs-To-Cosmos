@@ -147,6 +147,11 @@ hash = "cdc79512b122e490cd8c4ac88cd32d5a0615e4ed5d5021494ef9134f07eeae90"
 metafile = true
 
 [[files]]
+file = "mods/ctcdungeons.pw.toml"
+hash = "2312eb3356b55881705e0e721ee86144a2e078fac924bd7825ac539021eb66ec"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
