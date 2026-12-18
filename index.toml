@@ -148,7 +148,7 @@ metafile = true
 
 [[files]]
 file = "mods/ctcdungeons.pw.toml"
-hash = "8d175ef1640187812a736df64740780010dad6d7cf07174577310508f681fc8c"
+hash = "39c1383be12dcdf7c7c4213ff58663531fd5ee93f6e266c822c056c31ab97def"
 metafile = true
 
 [[files]]
