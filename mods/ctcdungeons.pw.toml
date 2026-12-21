@@ -1,8 +1,8 @@
 name = "Create: Cogs to Cosmos Dungeons"
-filename = "ctcdungeons-0.7.3.jar"
+filename = "ctcdungeons-0.7.4.jar"
 side = "both"
 
 [download]
-url = "https://github.com/IceWaterCome/Cogs-To-Cosmos-Dungeons/releases/download/v0.7.3/ctcdungeons-0.7.3.jar"
+url = "https://github.com/IceWaterCome/Cogs-To-Cosmos-Dungeons/releases/download/v0.7.4/ctcdungeons-0.7.4.jar"
 hash-format = "sha256"
-hash = "d166f4de46e2034408ad2f99adf37e55f21da73b5ecf8859fd4b70f3a39ccc3a"
+hash = "7a3e4398b872511708f9e9e0362d6f5fdf609c0aaab7761dd319b6662084307e"
