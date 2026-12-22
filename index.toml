@@ -29,6 +29,26 @@ file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
+file = "kubejs/data/cogstocosmos/neoforge/biome_modifier/moon_soul_mare.json"
+hash = "5a9ff77b6c3525e93876230612bdd66299de70788f6dbb4173dd28456811f983"
+
+[[files]]
+file = "kubejs/data/cogstocosmos/tags/block/moon_soul_mare_replaceables.json"
+hash = "7ecde71302b40bf7aff47ae820dd7a474150de26c1e4ae003ad473cbb8055052"
+
+[[files]]
+file = "kubejs/data/cogstocosmos/worldgen/configured_feature/moon_soul_drift.json"
+hash = "e2f32f07f5d8e046e16568062e59adb64fe094bcabd620ec051d6c7df7d78eae"
+
+[[files]]
+file = "kubejs/data/cogstocosmos/worldgen/configured_feature/moon_soul_mare.json"
+hash = "010cef96458105c89ecf54e4eabbcee49fb0e7e22b9c67dbcc3534c343149cc4"
+
+[[files]]
+file = "kubejs/data/cogstocosmos/worldgen/placed_feature/moon_soul_mare.json"
+hash = "36eb7a961f3f029152e7cd75275c1a4191400402e00e00a89db2e5f6034c79bc"
+
+[[files]]
 file = "kubejs/server_scripts/_lib/utils.js"
 hash = "75c7db2b5b9b586c9d54a0d9a0bc58b0c8d6561df497f8cffde93569f1e9e6cd"
 
